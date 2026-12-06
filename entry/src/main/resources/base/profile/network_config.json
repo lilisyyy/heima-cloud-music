@@ -1,0 +1,7 @@
+{
+  "network-security-options": {
+    "base-config": {
+      "cleartext-traffic-permitted": true
+    }
+  }
+}
